@@ -1,0 +1,1 @@
+source ./venv/bin/activate && cd . && export PYTHONPATH="${SPARSEVLM_PATH:-../SparseVLMs-main}:$PYTHONPATH" && python3 training/train_supervised_mm.py --filtered_data checkpoints/data/filtered/filtered_qc_clean.json --epochs 50 --batch_size 16 --lr 1e-3 --output_dir checkpoints/supervised_mm_50epoch --wandb_mode disabled --eval_every 300 --save_every 400

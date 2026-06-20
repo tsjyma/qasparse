@@ -1,0 +1,31 @@
+# QA-SparseVLM dependencies
+# Core deep learning
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.40.0
+accelerate>=0.20.0
+
+# Data handling
+pandas>=2.0.0
+pyarrow>=12.0.0
+Pillow>=9.0.0
+datasets>=2.0.0
+
+# Training utilities
+wandb>=0.15.0
+tqdm>=4.64.0
+numpy>=1.24.0
+
+# SparseVLM-specific dependencies
+einops>=0.6.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# Optional: for bitsandbytes quantization
+bitsandbytes>=0.41.0
+
+# Optional: for LoRA training (PEFT)
+peft>=0.5.0
+
+# Optional: for DeepSpeed
+deepspeed>=0.9.0
