@@ -2,6 +2,8 @@
 
 Code and experiments for "From Computation to Information to Accuracy: On the Feasibility of Adaptive Visual Token Pruning."
 
+📄 **Paper**: [report/report.pdf](report/report.pdf)
+
 ## Directory Structure
 
 ```
